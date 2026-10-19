@@ -1,5 +1,5 @@
-p = int(input("pajang : "))
-l = int(input("lebar : "))
+a = input()
+b = input()
 
-luas = p * l
-print(f"luas = {luas}")
+print(f"a = {a}")
+print(f"b = {b}")
