@@ -68,16 +68,49 @@ print(f"total = {total}")
 # range(start, end)
 # range(start, end, step)
 
-for i in range(3, 10, 2):
+for i in range(4, 11, 3):
     print(i)
 
-
-# 3
-# 5
-# 7
-# 9
+# i=4
+# i=7
+# i=10
 
 
 
 
+# python fundamentals (computational thinking)
+#   basic
+#   selection
+#   repitation
+#   list
+#   function
+#   rekursif
+#   option
 
+# if (x > 0) {
+    
+# }
+
+# if x > 0:
+    
+
+
+# object oriented programming (python)
+#   ...
+
+# turtel/pygame/tkinter
+# API -> AI Integration
+
+# html+css+js
+
+# djongo
+
+# java/C/C++/python/javascript/kotlin/php/mip
+# p
+
+
+# fundamentals -> OOP -> pygame
+
+# java -> OOP -> 
+
+# game in
